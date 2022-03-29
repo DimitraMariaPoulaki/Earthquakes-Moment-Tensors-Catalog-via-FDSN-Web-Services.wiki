@@ -10,4 +10,4 @@ git clone https://github.com/DimitraMariaPoulaki/Earthquakes-Moment-Tensors-Cata
 
 2. Install docker-compose [here](https://docs.docker.com/compose/install/) .
 
-3. docker-compose up -d
+3. cd Earthquakes-Moment-Tensors-Catalog-via-FDSN-Web-Services; docker-compose up -d
